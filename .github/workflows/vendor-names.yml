@@ -1,0 +1,32 @@
+# Vendor-name guard (slice 5.52, decision 5.7-ar).
+# Visitors must never see "Claude" or "Anthropic" on draftontheclock.com.
+# Runs the same check Vercel runs before every build, so a pull request
+# shows a red X before merge. Public repo: these runs cost no minutes.
+# No npm install needed: the check and its tests are plain Node.
+name: vendor-names
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vendor-names-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out
+        # Pinned to a commit (same pin as the app repo's CI).
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Guard tests
+        run: npm test
+      - name: Scan the site
+        run: node scripts/check-vendor-names.mjs

@@ -4,9 +4,12 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/check-vendor-names.mjs",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "node --test tests/no-vendor-names.test.mjs",
+    "check:vendor-names": "node scripts/check-vendor-names.mjs"
   },
   "dependencies": {
     "@next/third-parties": "^16.2.10",
