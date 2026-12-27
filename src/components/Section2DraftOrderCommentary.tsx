@@ -1,17 +1,12 @@
-import PlaceholderSlot from "@/components/PlaceholderSlot";
-
 /*
- * Section 2: Draft Order Reveal + Live Commentary & Draft Stock — copy
- * verbatim from marketing-site-copy.md. The commentary-example callout is
- * rendered exactly as the copy file specifies it: a placeholder note
- * about the example itself being pending rework, not invented sample
- * commentary text (per Step MS.4's explicit instruction).
+ * Section 2: Draft Order Reveal + Live Commentary & Draft Stock. Copy from
+ * marketing-site-copy.md. Real screenshots and clips arrive in slice C.7.
  */
 
 export default function Section2DraftOrderCommentary() {
   return (
     <section className="mx-auto max-w-6xl px-6 py-14">
-      <div className="flex flex-col gap-6">
+      <div className="grid gap-6 md:grid-cols-2 md:gap-8">
         <h2 className="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-text sm:text-4xl">
           The two moments your league will talk about all year
         </h2>
@@ -29,11 +24,6 @@ export default function Section2DraftOrderCommentary() {
             every pick. Your league&rsquo;s reactions, in real time.
           </p>
         </div>
-      </div>
-
-      <div className="mt-6 grid gap-4 md:grid-cols-2">
-        <PlaceholderSlot label="Commentary example: placeholder pending sprint — current output flagged as too flat, being reworked pre-launch. Screenshot slot: Clock Zone + Commentary Strip in one frame." />
-        <PlaceholderSlot label="Clip placeholder — full “reveal all” sequence, positions spinning and locking" />
       </div>
     </section>
   );

@@ -1,15 +1,12 @@
-import PlaceholderSlot from "@/components/PlaceholderSlot";
-
 /*
- * Section 4: Walk-Up Songs + TV Display — copy verbatim from
- * marketing-site-copy.md. Two placeholders per Step MS.5: the walk-up
- * handoff clip, and the composited TV Display living-room image.
+ * Section 4: Walk-Up Songs + TV Display. Copy from
+ * marketing-site-copy.md. Real screenshots and clips arrive in slice C.7.
  */
 
 export default function Section4WalkUpTV() {
   return (
     <section className="mx-auto max-w-6xl px-6 py-14">
-      <div className="flex flex-col gap-6">
+      <div className="grid gap-6 md:grid-cols-2 md:gap-8">
         <h2 className="text-3xl font-extrabold leading-tight tracking-tight text-text sm:text-4xl">
           Make an entrance
         </h2>
@@ -24,11 +21,6 @@ export default function Section4WalkUpTV() {
             screen. Built for a room, not a laptop.
           </p>
         </div>
-      </div>
-
-      <div className="mt-6 grid gap-4 md:grid-cols-2">
-        <PlaceholderSlot label="Clip placeholder — pick submitted, announcement sound, next manager's walk-up song starting with AI-generated title and waveform. Muted by default, visible unmute control." />
-        <PlaceholderSlot label="Image placeholder — TV Display composited into approved living-room scene" />
       </div>
     </section>
   );

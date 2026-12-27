@@ -15,7 +15,7 @@ const TABLE_STAKES_ITEMS = [
 export default function Section6TableStakes() {
   return (
     <section className="mx-auto max-w-6xl px-6 py-14">
-      <div className="flex flex-col gap-6">
+      <div className="grid gap-6 md:grid-cols-2 md:gap-8">
         <h2 className="text-3xl font-extrabold leading-tight tracking-tight text-text sm:text-4xl">
           The basics are covered
         </h2>

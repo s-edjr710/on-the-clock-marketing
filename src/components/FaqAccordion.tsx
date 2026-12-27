@@ -70,7 +70,7 @@ const FAQ_CATEGORIES: FaqCategory[] = [
       {
         question: "Do I need a laptop or desktop?",
         answer:
-          "For the commissioner, yes. Setup, league creation, and running the draft are all built for desktop, and that’s where they work best. Managers can draft comfortably from a phone. Everyone gets a better experience on desktop, commissioner and manager both, but for managers, mobile is genuinely fine.",
+          "Managers can draft from a phone or a laptop. For commissioners, we recommend a laptop: setting up the league and running the draft are easiest on a bigger screen.",
       },
       {
         question: "What if my internet drops mid-draft?",
@@ -79,7 +79,7 @@ const FAQ_CATEGORIES: FaqCategory[] = [
       },
       {
         question: "How many people can join a draft?",
-        answer: "Built for standard league sizes, up to 14 teams.",
+        answer: "Leagues of 2 to 20 teams.",
       },
     ],
   },
@@ -101,6 +101,11 @@ const FAQ_CATEGORIES: FaqCategory[] = [
   {
     category: "Purchase",
     items: [
+      {
+        question: "When can I buy it?",
+        answer:
+          "It goes on sale ahead of the 2027 season. Questions before then? Email support@draftontheclock.com.",
+      },
       {
         question: "Is this a one-time payment or a subscription?",
         answer: "One-time. $49.95 per league, per draft.",

@@ -8,7 +8,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test": "node --test tests/no-vendor-names.test.mjs",
+    "test": "node --test tests/no-vendor-names.test.mjs tests/ready-for-visitors.test.mjs",
     "check:vendor-names": "node scripts/check-vendor-names.mjs"
   },
   "dependencies": {

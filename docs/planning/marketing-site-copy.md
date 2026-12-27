@@ -14,7 +14,7 @@ Draft night, without the day job.
 **Subhead:**
 Twenty years commissioning a fantasy league taught us something. Most people running the draft never really get to enjoy it. Some get used to it. We think there's a better way.
 
-**CTA button:** Buy 2026 On The Clock
+**In place of the Buy button until sales open:** Coming for the 2027 season
 
 ---
 
@@ -42,7 +42,7 @@ However your league has always settled draft order (a hat, beer pong, a Wonderli
 
 Then the draft starts, and every pick gets judged. Live commentary the second it happens. A 1 to 5 Draft Stock rating on every pick. Your league's reactions, in real time.
 
-*[Commentary example: placeholder pending sprint — current output flagged as too flat, being reworked pre-launch. Screenshot slot: Clock Zone + Commentary Strip in one frame.]*
+*[Screenshot: Clock Zone + Commentary Strip in one frame.]*
 
 *[Clip: full "reveal all" sequence, positions spinning and locking.]*
 
@@ -128,13 +128,13 @@ Snake draft only.
 **Technical and device**
 
 **Do I need a laptop or desktop?**
-For the commissioner, yes. Setup, league creation, and running the draft are all built for desktop, and that's where they work best. Managers can draft comfortably from a phone. Everyone gets a better experience on desktop, commissioner and manager both, but for managers, mobile is genuinely fine.
+Managers can draft from a phone or a laptop. For commissioners, we recommend a laptop: setting up the league and running the draft are easiest on a bigger screen.
 
 **What if my internet drops mid-draft?**
 Your picks are saved the second they happen, not backed up later. Reconnect and you're right back in, no lost progress, no refresh needed.
 
 **How many people can join a draft?**
-Built for standard league sizes, up to 14 teams.
+Leagues of 2 to 20 teams.
 
 **Product mechanics**
 
@@ -145,6 +145,9 @@ Yes. Fully custom scoring and roster settings, set by the commissioner before th
 Full results, exportable as PDF or CSV, right after the draft ends.
 
 **Purchase**
+
+**When can I buy it?**
+It goes on sale ahead of the 2027 season. Questions before then? Email support@draftontheclock.com.
 
 **Is this a one-time payment or a subscription?**
 One-time. $49.95 per league, per draft.
@@ -163,7 +166,7 @@ $49.95 per league, per draft event. Pay once. Run your draft. Keep it for the se
 
 *[Fine print: All sales are final.]*
 
-**CTA button:** Buy 2026 On The Clock
+**In place of the Buy button until sales open:** Coming for the 2027 season
 
 ---
 
@@ -203,7 +206,7 @@ On The Clock is what we built instead: a live draft platform that runs the parts
 
 A draft tool for commissioners. Built by one.
 
-**CTA button:** Buy 2026 On The Clock
+**In place of the Buy button until sales open:** Coming for the 2027 season
 
 ---
 
