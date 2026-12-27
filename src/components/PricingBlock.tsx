@@ -1,10 +1,9 @@
+import ComingSoon from "@/components/ComingSoon";
+
 /*
- * Pricing block — copy verbatim from marketing-site-copy.md. Placed
- * after the feature sections and before the final CTA, per Entry 212's
- * locked placement rule — never in the hero. The CTA links to the
- * absolute purchase URL per Entry 208, same target as the Hero CTA,
- * with the CTA text locked to "Buy 2026 On The Clock" everywhere it
- * appears.
+ * Pricing block: copy from marketing-site-copy.md. Placed after the
+ * feature sections, per Entry 212's locked placement rule, never in the
+ * hero. No Buy button until sales open (see ComingSoon).
  */
 
 export default function PricingBlock() {
@@ -19,12 +18,7 @@ export default function PricingBlock() {
           it for the season.
         </p>
         <p className="text-sm text-muted">All sales are final.</p>
-        <a
-          href="https://app.draftontheclock.com/purchase"
-          className="mt-2 inline-flex items-center justify-center rounded-md bg-accent px-6 py-3 text-base font-bold text-text transition-colors hover:bg-accent-2"
-        >
-          Buy 2026 On The Clock
-        </a>
+        <ComingSoon />
       </div>
     </section>
   );

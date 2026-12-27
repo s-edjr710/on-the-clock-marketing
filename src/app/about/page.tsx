@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import ComingSoon from "@/components/ComingSoon";
 
 /*
  * About page — copy verbatim from marketing-site-copy.md "ABOUT PAGE"
  * block. First-person "we" throughout, per the copy file's own resolved
- * note (kept, not switched to "I"). CTA links to the same absolute
- * purchase URL as the Hero CTA, per Entry 208.
+ * note (kept, not switched to "I"). No Buy button until
+ * sales open (see ComingSoon).
  */
 
 export const metadata: Metadata = {
@@ -54,12 +55,7 @@ export default function About() {
           </p>
           <p>A draft tool for commissioners. Built by one.</p>
         </div>
-        <a
-          href="https://app.draftontheclock.com/purchase"
-          className="mt-2 inline-flex w-fit items-center justify-center rounded-md bg-accent px-6 py-3 text-base font-bold text-text transition-colors hover:bg-accent-2"
-        >
-          Buy 2026 On The Clock
-        </a>
+        <ComingSoon />
       </div>
     </section>
   );
