@@ -14,7 +14,7 @@ export default function PricingBlock() {
           One price. One draft. No subscription.
         </h2>
         <p className="max-w-2xl text-lg leading-normal text-muted">
-          $49.95 per league, per draft event. Pay once. Run your draft. Keep
+          $29.95 per league, per draft event. Pay once. Run your draft. Keep
           it for the season.
         </p>
         <p className="text-sm text-muted">All sales are final.</p>
