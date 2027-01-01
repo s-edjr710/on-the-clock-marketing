@@ -150,7 +150,7 @@ Full results, exportable as PDF or CSV, right after the draft ends.
 It goes on sale ahead of the 2027 season. Questions before then? Email support@draftontheclock.com.
 
 **Is this a one-time payment or a subscription?**
-One-time. $49.95 per league, per draft.
+One-time. $29.95 per league, per draft.
 
 **What's your refund policy?**
 All sales are final.
@@ -162,7 +162,7 @@ All sales are final.
 **Headline:** One price. One draft. No subscription.
 
 **Body:**
-$49.95 per league, per draft event. Pay once. Run your draft. Keep it for the season.
+$29.95 per league, per draft event. Pay once. Run your draft. Keep it for the season.
 
 *[Fine print: All sales are final.]*
 

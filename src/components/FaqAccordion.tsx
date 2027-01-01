@@ -108,7 +108,7 @@ const FAQ_CATEGORIES: FaqCategory[] = [
       },
       {
         question: "Is this a one-time payment or a subscription?",
-        answer: "One-time. $49.95 per league, per draft.",
+        answer: "One-time. $29.95 per league, per draft.",
       },
       {
         question: "What’s your refund policy?",
